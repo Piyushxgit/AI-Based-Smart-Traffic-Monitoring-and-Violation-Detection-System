@@ -1,0 +1,6 @@
+.venv/
+*.mp4
+*.pt
+violations_evidence/
+violation_log.csv
+__pycache__/
